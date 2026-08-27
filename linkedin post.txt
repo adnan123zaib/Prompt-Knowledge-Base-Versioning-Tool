@@ -1,0 +1,35 @@
+🚀 Built a Prompt & Knowledge-Base Versioning Tool
+
+I recently built a Streamlit-based internal management tool designed to make prompt and knowledge-base changes more controlled, testable, and auditable.
+
+The project includes:
+
+🔹 Prompt / knowledge-base versioning
+🔹 Version history and version comparison
+🔹 Automated test execution
+🔹 Regression detection
+🔹 Excel reporting
+🔹 A Streamlit monitoring dashboard
+
+For the demonstration workflow:
+
+• v1 → 4/4 tests passed
+• v2 → 3/4 tests passed
+• 1 regression detected
+
+Example:
+
+TC001 - Claim deadline
+
+Baseline: PASS
+New: FAIL
+Status: REGRESSION
+
+The main idea is simple: when an AI prompt changes, we should not just update the text and assume everything still works. The change should be versioned, tested, compared with the previous version, and checked for regressions.
+
+🛠️ Tech stack:
+Python | Streamlit | SQLite | Pandas | OpenPyXL | HTML/CSS
+
+This project helped me gain practical experience in version-controlled AI workflows, automated testing, regression analysis, database-backed applications, dashboard development, and reporting.
+
+#Python #Streamlit #AI #PromptEngineering #SoftwareDevelopment #RegressionTesting #SQLite #DataAnalytics #AIDevelopment #PortfolioProject
